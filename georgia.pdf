@@ -17,7 +17,7 @@ endobj
 endobj
 4 0 obj
 <<
-/Contents 18 0 R /MediaBox [ 0 0 612 792 ] /Parent 17 0 R /Resources <<
+/Contents 19 0 R /MediaBox [ 0 0 612 792 ] /Parent 18 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -27,70 +27,80 @@ endobj
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/2026-03/Nom%20Pet%20Ind-State-.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 346 317.248 357 ] /Subtype /Link /Type /Annot
+/Contents 20 0 R /MediaBox [ 0 0 612 792 ] /Parent 18 0 R /Resources <<
+/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>> /Rotate 0 /Trans <<
+
+>> 
+  /Type /Page
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/2024-06/Notice%20Regarding%20Ballot%20Access%20for%20Presidential%20Electors%20under%20SB%20189.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 331 559.56 342 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/2026-03/Nom%20Pet%20Ind-State-.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 24 706.875 324.654 718.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
 /S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/2024-06/Notice%20Regarding%20Ballot%20Access%20for%20Presidential%20Electors%20under%20SB%20189.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 320 85.584 331 ] /Subtype /Link /Type /Annot
+>> /Border [ 0 0 0 ] /Rect [ 24 688.875 583.251 700.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/2024-03/Political%20Body%20Nomination%20Petition%20Form-Landscape.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 305 458.632 316 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/2024-06/Notice%20Regarding%20Ballot%20Access%20for%20Presidential%20Electors%20under%20SB%20189.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 24 676.875 80.538 688.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/forms/Federal%20and%20State%20Candidate%20Qualifying%20FAQ_2026.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 290 461.76 301 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/2024-03/Political%20Body%20Nomination%20Petition%20Form-Landscape.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 24 658.875 483.711 670.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2012/09/01/ballot-access-news-august-2012-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 275 340.792 286 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://sos.ga.gov/sites/default/files/forms/Federal%20and%20State%20Candidate%20Qualifying%20FAQ_2026.pdf)
+>> /Border [ 0 0 0 ] /Rect [ 24 640.875 487.23 652.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2016/08/27/august-2016-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 260 340.792 271 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://ballot-access.org/2012/09/01/ballot-access-news-august-2012-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 622.875 351.141 634.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2020/09/27/september-2020-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 245 354.568 256 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://ballot-access.org/2016/08/27/august-2016-ballot-access-news-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 604.875 351.141 616.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2024/08/28/august-2024-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 230 340.792 241 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://ballot-access.org/2020/09/27/september-2020-ballot-access-news-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 586.875 366.639 598.875 ] /Subtype /Link /Type /Annot
 >>
 endobj
 14 0 obj
 <<
-/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 19 0 R /MediaBox [ 0 0 612 792 ] /Parent 17 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://ballot-access.org/2024/08/28/august-2024-ballot-access-news-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 568.875 351.141 580.875 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/Annots [ 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R ] /Contents 21 0 R /MediaBox [ 0 0 612 792 ] /Parent 18 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -98,68 +108,77 @@ endobj
 >> /Type /Page
 >>
 endobj
-15 0 obj
-<<
-/PageMode /UseNone /Pages 17 0 R /Type /Catalog
->>
-endobj
 16 0 obj
 <<
-/Author (\(anonymous\)) /CreationDate (D:20261213050228+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213050228+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Georgia | Ballot access research) /Trapped /False
+/PageMode /UseNone /Pages 18 0 R /Type /Catalog
 >>
 endobj
 17 0 obj
 <<
-/Count 2 /Kids [ 4 0 R 14 0 R ] /Type /Pages
+/Author (\(anonymous\)) /CreationDate (D:20261213093902+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213093902+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Georgia) /Trapped /False
 >>
 endobj
 18 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2229
+/Count 3 /Kids [ 4 0 R 5 0 R 15 0 R ] /Type /Pages
 >>
-stream
-Gb!#\9lo&I&A@7.lr!1Q1dR9#Le`dS:"*fT2fY=F/eA=\BIHaZ6+cEcmot=:jdKcJ>3U,cUQJ)TpL3g`(BfHe#ksm-M-aQ<`OCFe7+Wq%E=gUl&+o#\`KqC8=daq"M'=LjZd:iklPJ2#>"RAQKp7D3PbhbBA42OcB%%W(?Y;3?X%K_Lnr0`$U[)i3Gjd66rJ]&cQ/h,MWsk_A1kWjlR`(&U@$F'c=?OA1,p%^^LHu3c0R/f3WO05fA55To8t'jC:.8l2V/oqD8JdXLFim@WJA0Kt/WEN1g6Pe%'hP1)EE='Z1.l,?ktG8<1hCP"`KsaI[8hp_][TQW$YaCT,+7.gk4tUs1=&sXrP@IbK?MscC`;I,[ZQUC77L,k9ke7_hipXle?`Cc=9[oo==^r+<Brc#XjdO-NM:I$d]!H3<GAm:9Ni2^NSjY7r=0t2n=C;'#?"mgcefpudSscfpejD>3l&b0J6pco[L<;BXo,8N;.7!b;Q.?-L,E-Z1S)C1Hb@n*3O8Cb[d?WnFUO]&,#^RWYJT9@,j:LW1/K>AP%d:>E#+>a(kbGsfbB)VLQcHMJ.SKAPTr\SYp4o-kSdJNlKo4g(K!#_c(3<fpYe@pSD&lK%R$E\=p)f4f(jsI52uku$:HG`KL%DVVt#Q\9S4`-d7^BkRG4e`:a42_ERLod&<Y;g546c]3D[Mr=*YXT6?s8g*W6sqm8KTMa!X_*s-o3"POM.HC"/E4/eKXLMl;tuQ%qARdfH1\:0YhkP3-nAJ<S"@OY<"MpVHd'K[Y423&s8e?'Vt/*';&LRI*SN@`3_\j$^T7&U;Xq,(fX.+ZCM)ikKR$EMP6-"Vt`lT6'=madFXE730ZK^qG7p%G+);2Z!u_mn<LTU\N%>'iPnE%n4[TcU[kjD-\:9mj*k+mfOKS`:JP?!kQV!oQ(7.0b$uRp2.)(eYFp3;d/_jfWK;b[4Hj:(\_J4I,&^,T/IucQ4&``p`J!(<)<e3;7U"KPZ54[FYac-Uo`G7?jWRt.(k)DP$:>KZC6\mmkL!dq8`9;Od=Rp=3[SSg*kK?mN6";*u?S@"opgL!j#[e5&]ZF)h9q#[BU\FRqf:tVgLTf6(hQ\N.f,g6+>P`WiA,*n]&++1UgY-;jBeXUN(*?*o!J`I[+Z3f"(A`)hlPCpIdJP3!$i4,ca:!l91h#5u><_':-`ZF@d8Xe;aW;2Q21&[d+I&1Np*fl,FfZIbZ0UGua8p1VpiHk,^Oi=sMj+Z9B\)3=\[5$)T$Ff;:u*74N3dH,-A+c`upV>B++KGujSRU=&$9NSV4%f'7,0+T/u*5ee"h`\P=!<2N8jRq%ZN6[NgmVeG]D=*!"dBC:*TaqU]]9L4A1m8P8/.J\st'6K$.[:dRg`RMFZ6L7=*)fQi;)5H[(S`E!OS+lYU)38J;%UF?!A%8O&qaiC6+lrqieJg<lFS['pR'1O^aU-tqEHUBD^e[]:QB*L6?NpCAr;Wo+OUrn=#mnX!\id8EXjJFSIf#V#%Ii=*>1MIa782_h)+qhQQJrj='rY<mZ5o/d\Q4I?PtP,bpEXY59AOa5QL/9Ca=1\o%Z\8>DKThU)N,-*R6-!`+(\g1`\3l)H,\[oG^jZgB_AAG*!W$no!UN$>d$pke<P+7k\6Q:lao#u=k+7gm6F7HH(]OlDKXq8SZAXXVJl:%Mm!X^Ac@N`enBcsb)bTY]g7^_Gdq=<0juS22QN^W'c>'*;\=f=EF5sf+:bMWSDi)]nESiknDd>=&A6Z>]6Nl8,;4UFG?S"kHl68K/)maPo:f7A,+j(2U]WTD7.JnR9u\0!NBnZ0?_rcKN:X(6p+>/)^1eK.<5K&cqY1ssT"185kY?)pT)$5O^TTr1LW4C61:SYeN-&1SIkfD<O!Juh4`H@NFQ@A_;&;`_IGu32$I'A_3\TsgE:GHJXSkek16uhr.jnP[L\L3d3.gr$8!Uq;aMb3;(5#$i:EhNPL11i#@W?SZg[rC4c63pLO7ed=_i7F&GDYIbdD%>J0ut,CMZJ`?$s*-0YlIUBad-eY2*eqeH+JXBQEQ(#oRR4c@N>P\1jCcGm/+VhEroSAcIDqSJ^*,e;X-HB0T%h57lIp4aVn?mfXWL_O%-9+:t$fA0%-$"XCCU/4sZU-/YKl6+?=qcFM?BJ`SpO;?NYN\UN*9*e8IuYYSWXQ^U_T6:2IM(gq+?I-e6&TS7?t.C9QS5.mJ"H<R'>mEPm@hB!1Jd]1t$Y"C]OQ*<~>endstream
 endobj
 19 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2186
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1682
 >>
 stream
-GauHLCK&tW'`FV1EPH#g3gTHCr#l""J4ZGB*nE0s$(]@F>2.fS>":+%]"buBY&"+f0i4#A6l+M,h/goQ0?5FN5JFhN$_mA-\]6o0!C]rX_e)He)%E?"TATF5SSaG!ILhq<%(lJlJDY(L.9_hn2*Kjg4'd_EjL<bARloWZ.5h(NpU_G\#5ITZ_Nn!nN:q.@YT*@4i:u-$5uX&kKN>+?;_aWGP_CTOcMF?CFA5>`9.jl"'Jd_CV,"98Mj,PL;:<fXXD&k-jUDN]=X%p&#Kpo*`'Q@rXCdkKb+*[BVV%g1:PsUQ(Vm\=G?;'mQ2O-1H[uud/hS._?]=5oE+Nq\S(mmLjpF<`f]dMU8(\-#MOc=B_%VK\bK3'c(:KW(=dXF,b^3%Od9+E!/4@3!4f*-A$JD(\.V%V`d#kn>#'UL`kksc`3mF.9KR`#jK0Dn+:o%/8AmD?&;U5I4K-D%5+WBu]5V91i$Fap@<A]f_eP'Nu2:+TD[Tljrg]Tp0k271?=GUN@J0G2h=D(Qt05.A,JrLhmUTnqI_C.NPOAZ&1NFc.l*@$mpLF5XqE^;`adi*qcmUDkU=h0o%rGdLQEET5ERBE$$/XMQ!_@_7V/qci&(s`qe9k9,o+ABRk/n:lH"i+mBQg'++Uo"JGXZmcg9cE77Jgm&0<%_RL`"_1NTrPEOmXStr44<6$!O3@T>#3!$,N8,Xl?oJIpC)tK#9+_4>0`gu/"'m?T]+@m=_7cf,#nmR"8ZN'>-)sk,#c2?,K2!aca_Z_C<AiJ\Coc]V:Vl[CjH>XJ&!VC]n7@`>9+5ZJZ4DU\!UVOQYAoXlS."=K/,`1`B)>SXDg;cV9J.E#nHaX/em\iMEe,k6Nk4kV=QjL.`qEKHE@a@L-hk"PoR,pQ7`!tZ7]n5LLTZ)g1;eo7&291(,6X`9XQ8sPlf)3?6t,A&Xg2hA-D.h99F6o@kX!?EZcJ@9o=oe=`<-WWnlueXcBN6QcL;7+NbSJE:_4C09H*4Vu`,W`%=NeO>:,)-0/#R\=f!la*E0TBpm&<^T#k2AH3^J.1%75JDKSdlen<A"*5"=E@+bIARXmt>T'Ner,cq-1*3&mN1@eDdIG?Oq=(=YQ,lms6%X]d/WP2I2@3`[ZWhq:WOs$2>PW-XIoQ5e-1_8f41Qse>4peUlBBJF1)19;(]I)V@8TU8akRRVRCq:=*j>h7_h]M$ADa<61:;fO6L[U":`D9d)p9Q?[GF`:\#sZC;0l4`j1$QBF1n5[?8C#/O_mhg4V&sl#/sL)S-9Qt_C:ODjQNQV,CpC<0umsnkS47A#A*A2X=]*]PB3;Fk@4fM6s&l=F2^&<^0f(+I@R>FqD"Es'MIZ=iPkK_n1Yb%3L>Bak[\Z+/>;B.?S$HSn\._tGJ59r!'F:j]k7%<aV@Z(\/X/!\Ofop7=?bSW>:>[l5;*SO$J`-'+k)-P8?F&1+t,<AYWjGA(.E7^tfd\(:Y%_Sn!gJPM7F1U>p8kF]H_skNd(?ia.al@;t^P*O`*C;'!5Td=J4-YBS*`r'(Y]MtU6`:&TEK&e@L?s$*YY[<h4Y'=>H1Rh8!5E`Mc\@&]`-e4N/gTo?0rSarFj)a]/P_rgM+DrkO;^5]S]_<''!.Dmm2,pL;NiKQf*;TZ$BY@mS2-e8Za?%mCD%%Ttf>SK1`91,=H7a^^O1cTPO7c8E:16.*a_r(<4M2m/\L$9;J$?$e'4k=fAj:Mp#]0AgKBC=aR=.76)<h64>Dq(711`dhk2r)Z7ar$AsWe4k\-3e^5Q!E^BUokrG)-k1N6&K`*>37q*:ct*7?\jN/Vha723SgU)4l!N%c\l7HhRTf:VE#=7RD*fhJ2;'eVkQimQclkChj#1bj^MJ>)gI^T_"AsG*'9!<c"/ZdM0/XNnsN&In9%Ppa6N^TpG(U=Q8=YEHK"k:S[38kY`fi?:la5(Ha==`ge:5NDSKoFF8Z#S*CYPBpC<d:g2$XXGs[gp*\c8I1_"if%=".WC3+`\EPsk)baDQaj\sG-]pC2C)J=:k1@DCMn(&(YAH"U;n9J+F-2.><DR&QTi9Cg_djJGcIR@D@\_X7Ip*QYB8DsfVGMmfH_aOe4YAlrj.o#!l-3mIN<]Dk>MRY_k\%a*`O$`9E?I'(lmN'$%o*G715RtObbCR\b"1"'46Lt-p3;i92W.XP4F:_WMHZqk&EF0'@hY[c!'#j;~>endstream
+Gb!#[968iG&AII3m*Wqr1]b=k;sJANcEq<GWfr>o&.(pa.8U%2]BZTg!ha5KOr69e1R2SE+;VTH/p>!8&Ff3alt=$6pj!2_mg0O4dlEN:$XrlN>YR^pl3A3'i2'lA7i?b'Bc%Dkr\3me\0";KKgr:uf_<XO')iep!@:U%_Eet78ID'BS#2hoUXi1Tb[b&8>/@,4"bc/3!7M[QIGgAo#keJ"?XWa(O][i:?5.OfA4PqNBIcJ<816e(n<n3e3<Z.!4u0`'hP2-ML^"%p%21Bf1L-Le#;FHt<mf\MI.*J^PLu;q84X$cnM#@?L$c-nRQ(9M1)kIQm%7Pu:!U,E,V)1NRPU3^`ullAF&<:T!$Q-[RbW_K*rI3s>q(o2[&u59CLE%[`c\+70-Fo5&-^P\>ZHbA$XXjHpkh^M40>nm8>[=_"YA77/'AC_<E\l4pNp,jcRp05E79*SmT]',0+4F:9jt0(0AI_Vk)E[j2+Qk(/i]>cgk.h'RL':Hae>0L74o/B]M^8\-ElK8i,>sEs$7c8nW(Fn8#/Voq;3>^UH'tYn/4_bHj^mI4F#Hl65q&WXP#0qN#]gIbgH>/=2pt8X:RCHDhG*b;EOE?27iBInp?=PO9K!4r/_isTa!4f3rqC2$t7R2K:g.?M(fUISd6Z3?sa-V&U#$0gPkcA7M$*-(`(f+Ar->=@brXX:;&_RoVfT)m/n%+g[*-t(1P.+=d]$IbEQaTn44eiUM(WV]#PX#R(l'1k1qY";=C^^CVrL+;2.jg.=4*V>AQdcI(Kj"`GK>5J#K5-7S"Y]SGO=Y^$#^UkjOf^oa1T]ad=ENds7HnJn$)JO`;:/:Fekcq];8I0@$]FBAcJ'Omi%[`)CqF9^;Ahh!08^36*l@K:.)tb-2[nnj9VZFK@rKdsCqVA1.,:U\6@'me@-7Rj$N,Fp17saI<iF0gg)/fb?uF9^*!Arf!2(Nh=iWNY)in_b2]CT2d>I@DDD:<G[1)b=LN5M(\IiO4u'(g)tS&Z'Hqj*0%;dip1H"h<Cag=WZ5Y%.&9.o(7pdWgbp\f.n;u[QImg+qBAPVB4Y0ZVYJOg`43/=M`SnkCs<$TYmT#Qc!Y"3m$MneOXN*CPK[^oR`l+5mAB8Q;rB\#`tiGc2a?:a1ELf%:VC2iVIFS-^^]p7&7M`rLoTG%mDWs;bOPA%\[8$"Wfm0Qn#`_$\;4fgu1MmC4d(TAmJkX@/93>'B61J$;6Fq@HOOQ(P6b-$_NbZ_kM0pc0/.\3Br\N^GFR0NZ(Fj#]abD-"0<DELS_$?CS`(.)!"&Ti$aI'FtBaje^uYA:P&t(L$C@54mgV*e?#UCe9T;)Wt"L*nu@q/MEQh>c>:amE(`?R)j*6LoCnP1`-L+op0iK]c14lmr2A]fH!_n(G3p"k:TuWLlHQ:>Ju4U?-`#;F(_d?b')R^eh.mrk>(-9+<\RJdPYZk9flsBot8-l7XL'/Q;cUXCL6OOA*VhqBl-CkQUT`bB`]8B?_GmGH5N[=$(IgQ7s136-'hn<hRWQ<RVQ3g*d:?B`>B-)GZmo-DP7_&4[?jR#)G3;aa&*jA)C`U)@f3jgK`#uo2&0'GL5(#@P==NQ3*mM6%6/0I,*m9F*5K;&@IEJ??kd?GC(rJ%Co+imk#0b2#O!Vnf$`6i*&4AEP)YN_'O=u=*PJ@@IV#UI2Mnf@'a:2~>endstream
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2527
+>>
+stream
+GauHLgN)=4&q0LUoV9&F;C$B,5A>M5Gh0?+W_B6YH([]!6:);'K!\SUom7UM8D.LRS7JpK=f+IrB_4<5qTqEOq"DsFPS/D7;<Q(L5G6\mr1;Z<faV64:>Cu`*<uVUUYaA`O7@QVl?.N$r,grlBmZ$5,=.r")L*<1,W%Z(]7Ji]?ugHRn:i0.q:X/Oo$p=>c\T%J]7Xi7N;?O>=O-B`/>^oFU%4HW:MKMac2RBF>(>=Oqu(hYE%pV4aaR.7UEP)\'P":))?drA\H1"9%hP6+WabPbFS'gkc4sA$E/]@g+h%5"I9DJ5:n_PK$IW]5$;FqEdopU6F=@lC&B)oiIMU"4goUYJHbM^4!(^j4PPHs<^MeboBl)]59FS88TVY6n[?]F&7$o?"jL!$/,daFRBFI=F9#DZ<l3Xpt`<!0[N)V,P=(NO[3`k!4jsb0!&sHg&KJLA02Oe6ta4R@H[o:WBW1^ARAO2_6KVjI=hYT+;A1Y#Q/pHqXVR@ANb]=@2;J"QFRKoA7jPbC8#CL"<Yg+NOj+G+8.OIVn@U#ipeK<"IL:cT9(-STa(,?41qP`Boh5O@c+U:IIU6+Ns$;U_,J1G(jP)CNNi^q'NgcM:=e:l&i.e=c"EX%%Pk:'K_XH<hIXA6iP)drqVB<g*FN715eQ7g$@bYN5$mQ=aH4&a0A;MV%.Vg,L'jXEaa7LD:C4YqY4n.G01TXrN=Hr^DP#P(KK=<At(oI*aK*]&:0L1!nFPK9t`j*Ui\/>tQ#AHFPcY,OhI3DD`$58kd1^iR^+/4V\2cR$YDP#_g,R(O3l!me_COVo3"`f5G^rsC[hhOi^1%^?<Lm6t$Nh\5&^&9A9.i`dk;8:5*6d.rCe<W>XQaME$p4>6(4*+:Wk3oP1RFEi0_,2a*r]/gc"ei`.*"5aD)^Dj]^r3VI;7Hs33BAq2G+n)=p'L>]/*(E#b0&^i-5Fs-!kA[,?/"WBY>J/b([DXAW70)"VCU4"W1FERZ>+lq^onL;mkL46?XfPt!B$]8!gBl`SE3VpjatQ-C1QCCUQ%:aJJF8#+]J\SR$LsWk,W!'Rr.$-,EZMKbU\%6%)l7CBiN`Fu^Bfff9ZG.M0t%f8=^cB@qKE][rs%Em#+a")=f*U?Dl(Z<qE;>#,H8.%cPY!Ic9AUBY(kFW)m)Ko`f^=doH&1A>:WG`N*&n[b*XG!)[htpm"t$:OdP]#=qcJerk:,@pC0c<>;HLL%YM4K6qgffXInV8$r$dT+>32HM\VmN]8N0-'2Hg=kOu1mPjj@9;?pOK,_[]0dT!BbVNOlIQ2k\t"5;H9-GU^g/6G')hG<BNnh[*0B]J<mIJh@00eF3@/<4I4?,0^&7Yof"$b<OiKm]%%=)A<.p?(9)3Hs]h5L[fajlK0Q=Y38Qgd`Ek4XlOJ/&F2mRS_W%G'hcel\qJ:<[^0(i4(VLKi0Zs(fDG(kp?oceqj$kl)(UcifQ3h>!l2"dVrF6s-edU<pUgNP/r@*#"h.>jO-#>4nS,&R&ist#'Oe`:7$Z^'$8EfgXraF^d34@PJT+tY^"Ft,Sg^+E[t4q!((Q1FsY3OQRHaVCq_Gu."j3]3^h,Z?n/dK_Fhjg1'Fe'$HrHnP$sD$J4AXYn#9.Zc[VN!:#k$1JP/LPILl)\P0'4OJT>h_83PZb7?[*X>BWJ?Z-^/(]_+t\Nd"_FoH.M&-cRGR=?o4XKdM^aJL'a3d4fmaGDf]bGZEh=G[+Ih?q?05aO(r8Eb0tD98H1gFr_f.7KOCW#)1V4+jlD?7"i>b7l0D]*H3g$>_Ye[D1-dX;/X]C^nU)iYBd*7-T\6]\qqV0LQ,@nrWHI'-VDOK?(P'Xgb+,I-Af"pPtBc;FWGL<CarV)*HU@kjO&lLs7QBbH9/aR^N7]hn#if8D_EchaPs`u+PakG[L_=>ZDt.pjil63Ne&1/a$0Rb^.!,EPTA6,[2o#F&Mf"mPL)ToP&,Y!GJ^pn.?B9Lm&`jV&GY@GB$ai@LQ>02@@jt':7I`a!fM&&a(Te)1"_l)A&B&'4Ml9MeoEbFft-6'da)@1?cjI9Lgm9ULf3=C<#EZ@gN1lmC"scdl=.Cu"p:dhZ)QT`ciZLMZ%;Gu`<!7ar`(Rr:#"-49Y!["I%X91+Tnm7^7O4H5$ji,/h``MalD`6Eq<)#gjd(GGoPk])^nLD]E@oMmW..k;sn_(*K'f2bB*>-2i.n%:81btgZH%44E+d85-SaYeXDLMnn*akIFbt*SZ":/Z&6]Rp.MQn^R"dYJj0cts*d+Z___FJi>WoD@=,Te?KC#:^)*?DBmeF?+8.hiJcC4oj:?]m.#i%Pn<.Wq2f/4S+Eeau.1,NfB0Oos@F&b3hu<KV*.@?V?LiH4[dTFk(K^ME!K(H.R(sh(V%+;ui/W?.)d,L"<!l8uLeaA3!NC`0OJuAtqKdQK]6q8\gc3o08F#hn3kN$ds7M<lclLK0i&IE(GY5<=fGQ'Y[LKimI[]*LFO$f!cq7ic2PA'rk]4M5Yq`W+kYsW9XeDi);;oJAk'pMr8[3]##G(c'.U+P;~>endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 716
+>>
+stream
+GauI3gMWN8&;KY!MReS.<q6hVd(=+ZN@I@sPNBN!^_!sp[b*FZgNUkZ:0!N88fA99^u5%fq$dBbSmo634i"'#[MBu2PRWG%-;^;NE>d/oa+]aCo-E@1JSg]#Z%2G0Lo,,+%H/%i64\tFd-4pOd9)9*@;oI"T&i5T]6Olb)t!7X+\b8Q4q#Yn4V04n@OQR_4>GmG>5\KE+&IFa.kE8MR\mR!n\(l.d7o]r+N(8FEK9TpaXdTF;3+Pp[N'W@EEeGKXN/o%Z3lPR#K4O)3)>fZTSFGSH1I;6K'Lc`5OHhS97;QX_t6'>=o*B0?9kb4+d_P^hJ_3t`n]ckX(aZpB$P__=D\s>GFg\#_ia"X&K\9^@t,Ws2rjH-AZ3_jCMsL7f$.-l.XN>=870E+&?_,FgWCZ&\S:_9@l^g/dTnd9qP+CUm]b0!;iigRB59;JX#h:BGGark'V<W<D*l2'7cE=k!50%knZ;(6HWPuci6\s<Z`&4JYo;qDCsY"#BQ(q"kFLFQfAkAE;quT"dTc=ER^dT,2/#VNf\0`t(F9>)/-risgWqjdor`d&lcqE?4*T:HBA^U-I9)7?DlDc,fi(9l4,W$i"jIUAnUbcNn0&[nPp:TmBBMhl,2:3LSsXioKK[H$j8[B*(seVofH$V/O7<02F.0l*5O't8a[;V]fpSs$rIpY1R!^3gHHQin;=%gBFadD,r-D_m%+-/,]']h~>endstream
 endobj
 xref
-0 20
+0 22
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
 0000000209 00000 n 
 0000000321 00000 n 
 0000000516 00000 n 
-0000000724 00000 n 
-0000000996 00000 n 
-0000001268 00000 n 
-0000001511 00000 n 
-0000001751 00000 n 
-0000001969 00000 n 
-0000002187 00000 n 
-0000002408 00000 n 
-0000002626 00000 n 
-0000002892 00000 n 
-0000002962 00000 n 
-0000003262 00000 n 
-0000003329 00000 n 
-0000005650 00000 n 
+0000000711 00000 n 
+0000000927 00000 n 
+0000001208 00000 n 
+0000001488 00000 n 
+0000001739 00000 n 
+0000001988 00000 n 
+0000002214 00000 n 
+0000002440 00000 n 
+0000002669 00000 n 
+0000002895 00000 n 
+0000003162 00000 n 
+0000003232 00000 n 
+0000003507 00000 n 
+0000003580 00000 n 
+0000005354 00000 n 
+0000007973 00000 n 
 trailer
 <<
 /ID 
-[<2b6c5a10d967a4edc40726aa1a5840b6><2b6c5a10d967a4edc40726aa1a5840b6>]
+[<5eb03ef1c3fba607afe229a2b8ae0b41><5eb03ef1c3fba607afe229a2b8ae0b41>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 16 0 R
-/Root 15 0 R
-/Size 20
+/Info 17 0 R
+/Root 16 0 R
+/Size 22
 >>
 startxref
-7928
+8780
 %%EOF

@@ -17,7 +17,7 @@ endobj
 endobj
 4 0 obj
 <<
-/Contents 17 0 R /MediaBox [ 0 0 612 792 ] /Parent 16 0 R /Resources <<
+/Contents 20 0 R /MediaBox [ 0 0 612 792 ] /Parent 19 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 /Trans <<
 
@@ -28,62 +28,84 @@ endobj
 5 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.sos.state.co.us/pubs/elections/Candidates/FAQs/QPOandMinorParty.html)
->> /Border [ 0 0 0 ] /Rect [ 50 486 355.008 497 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.sos.state.co.us/pubs/elections/Candidates/PresidentPetition.html)
+>> /Border [ 0 0 0 ] /Rect [ 24 509.75 542.55 523.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 6 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.coloradosos.gov/pubs/elections/Candidates/minorPartyCreation.html)
->> /Border [ 0 0 0 ] /Rect [ 50 471 336.328 482 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.sos.state.co.us/pubs/elections/Candidates/UnaffiliatedPetitionPVP.html)
+>> /Border [ 0 0 0 ] /Rect [ 24 489.75 518.1 503.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 7 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.sos.state.co.us/pubs/elections/Candidates/PresidentPetition.html)
->> /Border [ 0 0 0 ] /Rect [ 50 456 323.008 467 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.sos.state.co.us/pubs/elections/Candidates/FAQs/QPOandMinorParty.html)
+>> /Border [ 0 0 0 ] /Rect [ 24 469.75 527.51 483.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 8 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://www.sos.state.co.us/pubs/elections/Candidates/UnaffiliatedPetitionPVP.html)
->> /Border [ 0 0 0 ] /Rect [ 50 441 345.24 452 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://colorado.public.law/statutes/crs_1-4-904)
+>> /Border [ 0 0 0 ] /Rect [ 24 449.75 368.6 463.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 9 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2012/09/01/ballot-access-news-august-2012-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 426 340.792 437 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://law.justia.com/codes/colorado/2024/title-1/general-primary-recall-and-congressional-vacancy-elections/article-4/part-9/section-1-4-905/)
+>> /Border [ 0 0 0 ] /Rect [ 24 429.75 510.29 443.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 10 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2016/08/27/august-2016-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 411 340.792 422 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://law.justia.com/codes/colorado/2024/title-1/general-primary-recall-and-congressional-vacancy-elections/article-4/part-9/section-1-4-905/)
+>> /Border [ 0 0 0 ] /Rect [ 24 415.75 305.76 429.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 11 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2020/09/27/september-2020-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 396 354.568 407 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://www.sos.state.co.us/pubs/elections/vote/writeInVoteInfo.html)
+>> /Border [ 0 0 0 ] /Rect [ 24 395.75 449.17 409.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 12 0 obj
 <<
 /A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2024/08/28/august-2024-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 381 340.792 392 ] /Subtype /Link /Type /Annot
+/S /URI /Type /Action /URI (https://ballot-access.org/2012/09/01/ballot-access-news-august-2012-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 375.75 514.2 389.75 ] /Subtype /Link /Type /Annot
 >>
 endobj
 13 0 obj
 <<
-/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R ] /Contents 18 0 R /MediaBox [ 0 0 612 792 ] /Parent 16 0 R /Resources <<
+/A <<
+/S /URI /Type /Action /URI (https://ballot-access.org/2016/08/27/august-2016-ballot-access-news-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 355.75 514.2 369.75 ] /Subtype /Link /Type /Annot
+>>
+endobj
+14 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ballot-access.org/2020/09/27/september-2020-ballot-access-news-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 335.75 531.42 349.75 ] /Subtype /Link /Type /Annot
+>>
+endobj
+15 0 obj
+<<
+/A <<
+/S /URI /Type /Action /URI (https://ballot-access.org/2024/08/28/august-2024-ballot-access-news-print-edition/)
+>> /Border [ 0 0 0 ] /Rect [ 24 315.75 514.2 329.75 ] /Subtype /Link /Type /Annot
+>>
+endobj
+16 0 obj
+<<
+/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R 14 0 R 
+  15 0 R ] /Contents 21 0 R /MediaBox [ 0 0 612 792 ] /Parent 19 0 R /Resources <<
 /Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
 >> /Rotate 0 
   /Trans <<
@@ -91,67 +113,70 @@ endobj
 >> /Type /Page
 >>
 endobj
-14 0 obj
-<<
-/PageMode /UseNone /Pages 16 0 R /Type /Catalog
->>
-endobj
-15 0 obj
-<<
-/Author (\(anonymous\)) /CreationDate (D:20261213050228+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213050228+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Colorado | Ballot access research) /Trapped /False
->>
-endobj
-16 0 obj
-<<
-/Count 2 /Kids [ 4 0 R 13 0 R ] /Type /Pages
->>
-endobj
 17 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2320
+/PageMode /UseNone /Pages 19 0 R /Type /Catalog
 >>
-stream
-Gb!#\?$"c/&q/*0fS@aWV,\@aU;!?La,Sj<['>h)dhfba,UB(W!/1QXWm`&>c[m7%CR2*C\t(pSn^o)mSD?>TG-QWcr!<<afb2!3V:Se#6q"L7&oeK3m>po-p;N@7U0]hiBc9EBN+\i6QEOZR1XYWDDmn:E+u/+`YS_^T@M6WN3F:U?1q9o\c"1Wsdd=5[q_c'5n/CJ<^s@Wh-aQZmAe9Zk3VElUBfm.FN5j7-(6:^KisLJ_%mgO+0mK%NM0.GiR8L*o-1bY',\%jsFJd<OZmf6d-G6,[k^-SpS*L3XSTQ\<8EL7$mVM;j8r5C(:8LmmEa(SRnYOaGg+)-?C=beUNH?J,,+5r=B%__JRq4(cpH`<fi3LRJI.SnPqg*If2^q1(1o">oIoR4-Im!2#NDk?[c!&5#V?4>83iNS!N?Yu<ksPXEb2upC9k)@>j)9CIIKL/PG_a5iJX"bcp:#isBVJB8I&X?4C1(OK5Sn"3*<X,n-U0+h<*6:sK&c<"c6kZk=!qtE!H5Bj:].mW?#,9oHh^!u<:(BK)2J6rK3mdU#B^Yg4KAc#c9j=YJ.Ua[4p)rTiH,i",/gEkjiA*EiX$b0\qO3Z\Qo:1>ng"IEt!@64r@6CW4dH8Yep#$eA1[;chu1_53E/$$:HG`PX.*fBCUcq9S4`-d2RQB1Ug[PT_EDi.NCdWM[bL:#@/cI1'7i5:Z&33rkV[r0^OMGjR"`H:7_J`KR\V/N6d&0$NGkua0Wlj0ZG+M75XqSe#2/gP]5+uKU55+[>!%"jQC"n@gPK!05)jr3KpO<OlS9A#ADUbAX.d.8`Vp,M8s8MiLc*7Z$]-oA-gG8S*Qh@]uMAPT,gEMaN(/#S.pLg$n^9E`"7bt^EF^KZj'FgMS#4g5f<C8#T(j3b-#frgDmfOGu.*[Rhf!GUj+M`%qua)AS..P*H80/4aKI[P[K[l%=KfJJcWJk)mBjle,_#^=k>$d<CQKHje=>O:!Ktup*_Y=J#oZ3GLRS"p[U,3Nh10"*7->XbDc(]dUDH3[>)_%%L+eM;.Yd4$^fXMj)_Aq..MQ[I)*L5Unb=d3np[0J68g(6J$&^aW9)hqpU;@pE#7(fg%"4d_\YrWVUL?E3Cjg1M#Z[`;ljRCJ_ea<>6I.r#C(k.+(fiXpiF[6Ke3iU0/!kE844"UJA2U$n6K'*D>KWHE5Za/nf<M'pCY>_VI7Kb"T*`ZMh)n:4'g3:MZgh9?9UL;bmqg]>;F;%!A%s$@uH_'/N_CJQqGt9SKMBd$o9TkrG3EpM*K.D;ZIB\p=mWS=t:V67E1g.0)-^s(D`VH`n5tI#\]>^CYd58Dq0VH]rLbSY8dDOoK4P#+.6DWRXe@$i0l:.cOXH1L'?S#FC96F.+^&33aXa`==Ng2'b:O0DBBWHo.>kM\?%rDK/I:Bo;<gm9VAtro/`\SBaua&%L.!O%nQl=:VhHoU7Nu6dkohKn#HR[9eG+mbiGBH6oDae*o\pXd/pUp;&Pa(]X7=fm$9:?W9A4&]epBXmJ9nTjDM(PQ1*G&.*?2U+k_773[o$ZrX>=IPl#r!$@e!7=)@;bi1!19#P#,ij$B.gpMM&"*,g=.ORH).>i:Ni\+\rT;cY[Df,Z:Z)2+_oWo<nrC1kgY+4!(V*b(jCs'S[H*qa6&s[3N;oM,qbXJ_hi]-^Lm,"6:Xu@]cF@Q[+o;C]cGDLn+<*a!8pAX-2p^OaXai^=RJ8;$S&^cRAao/U/3aYOTJ$06qe\qdCKVh3:Ulnu&EcK4j'b74KL0(AeRr\?^f`um`c?Kp[Xh1lV=c_>-[tKNa8UdU^&mSTaA;;GJm`&94<,[dI%uP"E<$4;[QQMVJg;>S4<CaA+NPX0;P&>$MFB'@7(SY&6V2h<#6Ee6kK]@"Y:@A.%\8IrudZ^pg**k;:"V,oi/VTNrl-[A:,u5*G"Ujh>Dt#_ANJ\V'*e%5ZR*'<1.n+fSj!q=Wb(BWQcQ!p/]0ZC+fQ\WOUBV])mL^!YF24':NnWO^$@cMM(Fp27qViO@,/mIj[#n#e#/!<@<a!=M@@_d8/=DYF4B?QS[H4tTn3QM'BG.tL\\^d,U399M4FNbK0Y@iMB[hKle<VP$`!Xc+"&@::VnNV<E1Oi".`lt=fcmAQ_;397AYl5P1B:deP@`.e@%"SR0\YW;<*F4j5ND">6Art7"QE@jghPG:\7Ua!$X+"e">mOM>CE[_r&(8Xk;\^W]V2eIC@(..8UR]dVJ+32k#S@+Go1";I@MVn`oD#/h^S^e%I*GPAmmM,"8\V,R]9'Aq13YB=<-.!SdqeB:oSI%EI?/OZrM!Rdih]IrlN^_ikMB((e"~>endstream
 endobj
 18 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1492
+/Author (\(anonymous\)) /CreationDate (D:20261213093902+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213093902+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
+  /Subject (\(unspecified\)) /Title (Colorado) /Trapped /False
+>>
+endobj
+19 0 obj
+<<
+/Count 2 /Kids [ 4 0 R 16 0 R ] /Type /Pages
+>>
+endobj
+20 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 2410
 >>
 stream
-Gaua=gN):C&;KZP'Re*#cl!-D2o->4]]B5RMGpKs/qc'5M'\.)%VC"`oSh".MoD/:>:Ef0eBCVdrH1oF4E0iNRK$t-E"R_DjalS^S:fFu3tU;b3'R4ek.Rl*?0DJ6/k-e_p,3-YFpN'o?D+dk6i,MuKC*eDY8`&[j'T:I_9I?;XYO$F7LJuaGT/V6$*C%X%mgT'AjVdiIt=E<T]V3pO>@Ae6(gu_>X;(0Q'>9cZXQZT,`j=830KTG&i(nOP-%Nf5=#-*`4tLq*q6KXMsDF?`JaGBn_XXb>`_qN!LDn*-0N;.%YGOU=M]6F0pn,g':J>)Y(`iCd;<!((N;rQWA&m/,XoNp%+CFHd0<AS^#1H`QH?-9;ai!`0Qc&g8LhVsFMEjBeT:]'4+P*UXBrYOq*+3m?_e-.&-N*&RA9/f*;s[LVG&[Pce7V==A_"n@+fGTp%fRokk9@2#Eaou&B.]sTc%TkRNpB^UhR8l.\dVS`q_Z1SO?MB$9fsaN9R9uFnm%O`kDMhh^!4i(JRY/J%/eiT)GSq1F<nRB1`fa(k/Y$9Og@C2qb(X+B&DpF!NcV"ai_aEe-Z7abUaj$iHl_rht\hpo`Li6\Xb4lZ)tOXVeO9b!i3MPA6:1?*o.T>%IbI$E4_5&<#Z$9F4m2H46:N*$[i>W!FkG=d;ol2Wdf1qo?bI-lu`!PMp#!4hMZJYc\@k$ZjTc\5e,sglba-OX_XZ,Ec(F62G8W.%V)'-^s)8^Q)kKluc*fL%$$a(`%4"_;t.o\15k8Ur[m>IDW-1'3[4O+57%]W[J:A[l#\!E/Y*F*%O`?I/sbSa>W",]"X*CO*AJ\lhYL@IlG'4`oF\YT*(HgN[WbE'dQr%&O4^5X[#m@LDJqJ(>mt.>/m(3KH'[g&8J)+.(($.K7f4_$(sV`/U"44PcBop1hK@G`t=*SG9^F<XFl>(L?MC()oJVbK1Ii@$7n,tCgH%;2!3MFI@$.\@:0V0qki6p)^)_'iGZ;ae/3LhD(NM]c#hQK4JUH>]nngNS=#kSH;+a82'q"QojHaI%Y='@0t8Ya<(=10?3!]^VThulLeEfXoY]/)m!b.1,rmI_Xa,4W`DJK?VF&7>hp=`,dlZKu[G*L/57DYS^oDr3B@VB6YZjXoj2^Jdlga*!H4QI<K4V[f\ppJtX(=)'o(n4H:tqg`i#g"I*fN>5l_dErS2)Ge\`+GgLNGi1(V5UoOS962p^c4EkS`QTEP@O?(?^^a>V9kVh=R6`G04VIS/Q=I6e6>1)50<1HAHW"Hk6e=3a-EDj46A%AM7Rs*#0Id:Fl4@Z$\rY\PYBH`8$.BeV=)Ch?gVj4ac>OD6U`-2E3GFmh`V5-Eu&_H()B!ffpY;k&np`?Is#5kDo"W^>no-fA$>QWlS(?M4,q</\T6*3N])G18EVb.bQs.jb&^@a6bm9f@fGIX98%.?ZONnacq3T;b"k1B,i@5KNm1*K;uOJ)789UTR0niIck'2L9l@0N&gTi~>endstream
+Gau0DbAu?,(>\:,mNSWn;\Xg2+4eTpfTSoRE@`P#DjiqTll!Ik!%9@_O3bAm5_Bb"N+I@;.Z"AADkHnfpG;sBnIq;IBgMBp48SJa5X@qb)[^%-VRp4"c/")_oV5D'P.-AdI^6iJ`A3GT](u)SQdG\"a]lW8$C^iUJ&pmJ_Mc8RR:C6DRer!hH+\@3,e^nTcWTfn.rX::Ju:mF#j-_pmL$OQ?0.=e=[dhh+'Rg,:o2MLUh(d):3SATmQYgf_kZV@.e/\?fa&'gICpC4KeY0r!.NsrDk:*BJI>)e]75293sKC91!hTa]m-s%f6>mRD`H_@k\H^_*^</-c<$]&e+8ptE064u,.><-EAIPh:rEj_gn=-S`?g,`W(`MZ&im'_Sl[M#1mLdf8DWpc6(%AG;,rHc5KQk?CT.o1)2s7?K:n`dN!GG1*!?Y"6h3U6oZ-a$ciQVdHs8N6i1$f@7>nL'Do`\oAc=BY&m.(B=65`IfsJ=`H!TIXD(F>CXcVF>jCssMr='&bc(8[V;(;AMpe+p;b=lU9HadmH.]M5q&p9bG<31.$piku2D(8i,>+&5kPoHP-!;kCt/ITM%TmP>X8ES?nEJMC.c`.!o=G7'hmGNtTUh*ir<b=j&XETZXQ>d!X*=@q;*RY)BWgqCsR5^N7eF#7DPMc_[K67<B$:a"cKs1nc1"t&[`@IS\E)4N5U?&^GQHj!)ru@nMo)igu:]E;`s7k>_CZsO[@sIjkf[CENYjm&=CH!5Vqa'%m4V*MQ=O8h.mQ1QlV*DnG2&`t5r?-L`A5!ejZ[&-aU7n%dD2sHGX0-9</,)rBNKVsPI@#J*2tEU_s*jfd:udm%1nSl'Yk\]_cF=J1r9$$P7:4tDkYF5pfR/DuM*VUAfo9k2#j7<*S;/;,V+*Anr\H]CI#4WgUn`i\q\b%kquHN1q"n"XLf``+a%r&LB9/ARlsr+Da'/$65TD_o.]DTV#iL3e%O:Pu0X</a=^tcgn8ag*6fF^CEupe@'@.-,?T+9<s+?m&,lSSG*-u]`a(s?X1OR?&FUink6kT'NGB=OWQ(j>)3RPe5Cp`HtpWdFRSr$ZSD7-<d&%6MuY[>iE:2<+j>FBN-0qYM+):nAW`*ZDL-#M1iHq'j,>`,DT@$]FlOb-$;L8<Pk>+WT8\DJ-ci!*bIoHLna1RWf-@*pY%rH2GCs#kK_=@>3F9K^[*68?PY'!s`+Fk[qQ(mG)&bQns&1+&aL/%fZo%D..!=SPOEEpE>KP!3+\W^^U,,=1@;+#M5t(Xp[UcT*(3_tR@D']^9dHE5VY@dTSbhoIBI+Z5_,WUP=i#EVQiMKWG^S_1asJ^6F1F@D/H)+iD86<[IPZr^,o[41M!6=]1]F6_/Fk^Q=1Df.#6MQ^'04<#ToN,#Iek2I"uB6;dm-qGe\YHs22F[ef$,&amI\BXA2IP<oAcKPa?^34d=S?PG)$QJRcJ]c"LAVq,tPfh\_c0/48dJ:rK7AsHj(`U)%C70[ZdR0<c$*>fN9h%$G/\\f!PW#@B=gAT0B.!>P4VQm\!fs@r,b3P.>rWU%H3^]N"q:noh3ZL47*YF[d'/%Np9!N')te=-b,4:_X&5#ARK3Fr17d>@A$k>WL;)RtHsM!g$"BFQT%*O9@+Me*OYiR)4+p0=Pu>1$K;%Aj:rh`Yg"qiT1XnWhBkM?0N65IkT'#,1YY]W'R=]IaD35#i@%=`kX,Of3#&\3f;)9@-Ltt$L1[u"]ENX(_mJ2oZGGKX1R'gFuNaOR/4kfl"kc$)o,9XXBa1jBk&Z5+$VMCuWShJ-N3/I\TNHCSgi+Q;.k2;!":,4[_0fP0(HTGfU=3m$K>dWVkdog^Sct+Vh9rc_^&_O<#*15WX7gS#gHtta\<iEMD^t&t/!=rVaaO@8$l7?;%-:W;2<.cHo3sdFGb4a7(NJ)@kiP_$$W&*(;RJ,'bCND8&_/fN,e5>;SDlQ4]ejB-/q@Ss*?)]>2VcDJt.n]K$WCY7cpOBjQn7!#9FH-d%eY-#$SS$Wl]s;S^QA-gYHg,o=:A`>TjT(k23j!>WbTf)7Wo9WPVF*(W$jpYV)i"Zbks986hqJk$UZi9b%1Hs^Rd5u6Qnlkk*QEM.o1PgX6g!hfLd90[5T'?p6$TBD[qqFhqH#G#HWbnUF#[oE[P.<_YMN'AM')\g,TLo@Kh/o-MIde*r'chjAF%Ft"74@h>GPSgNH:eI$e-Z)(Ak6_GOL3(KAZbbhHN/:P.'SGnP,&RMNL,n^Os$*op_!68Zs6uE\&"9Ve.M!csV]'Mk+)#&6tVa$aj!)e*i=2qHECVTVp(s)Cba+h:\0/>!M*-Sp;kWD4A"JV\b'Q^5H-!Z*lD#hnIpa[!f0TmOGY*;NWT;8+/HnI$O9:D`KVqXnJ6p3<afAbPOS8h_#W@ZLAulO((Zsrr<(GJ%Y~>endstream
+endobj
+21 0 obj
+<<
+/Filter [ /ASCII85Decode /FlateDecode ] /Length 1535
+>>
+stream
+Gau0B=``=U&:W67fLN=oJcs'AI];][D.hT!OIEh(V?<$DN0FGZJ<]>erqPoEP[p\p'ZZ4kej0ALq]39OLB(\oHS9,ao/ZU73:ILA$fDVT@/^PHSW?kg9_0q@Q:5L!kP1HWd?MPnO!>FXAu'-6(dea(&C?aNAg92CH(<gPBq>HA#)r7f);+%aaHKJiS0^N<]ZQ"]0H?_%]S>s1WJhRgJUcV#b"C2V$[WCb3[nlbpDqIB_Yj;W[`<[;icl7aI'DnbBY,[O+N=AT`bR-HOt_lHKntp?=EF3qeB2tl724'tLQN7M4Ue:]EQ$dP-&Y51%;)kAK`n)BfN?Zp:[&,;YOV:aJgAP:$6H&&)<KftrEZj^Z8!D?Sml[f7+_lTQS?/?17iSj3q^)'A(WLpPD,82Z"=b*CIBBp]6YL1;/>:_gB>ej<LF':MF'?_!M6$OkLPH0,OQp5CCq#oEA2r&;QlpNMbD-C0Fppf!6<Prl=G8%Kct?!Il@cKAFU@O]?!ZfOaed6_OPU^C"DVn5B6U!IQe/qr0O+;3@-.o6jbJL<=4`F'h0j@XW7[P:l;YqLcM:NW>fs9VcHr'6E<a'iFW;LM`f8ecH)_TQ+.6tH>Y#:Kc/5a@0R*>.D:BI1V"N7A<V_@<#V/p;K9B$%l4hFYMn0(Tn._t$K628TQ1BLmGNskA]-SNb'8g:VrZPfh[;CB&FdcY\+Bf\(6]rQ;cp;niQh`*BWHb::Vj-.-MiP"[Ls78A7/nu4LJop[L#QY`L!s5"4CA`<NF-t#d5d$O?:1X83dk:ke!.NYS'ScJm(ePnK^@9;l!Tq$8C'Pr?uXkThtK]J?;8?[8$ca7(=7pXcX+Y(rtl6$2i$jr2.H=$`m$a[J$K0Xb?Z]<jGTY>Z.$Y1l/mc!D"oi"/hG'.3M`>X08Vh-\?ub@F=CV,nR,sDO"69R6)%``:[]r)s.iR4<*UgKPg-=XX6,-(/ji1laic$Q.2Y7-kN\bZ'hh;9XR&nrg:..h#&tWg-QkSGE@8RVU$O!(sq^\p0^5R-dEfBR)3.XXPA[$D`/P(Za#ulX>$_uri3YS^>'38s'i%<o62GBC64n?20F$I>*Q]-[%ERM'.Hndn"J>5o=H=k<XO>@><H!UYDttB?3SdFJ^E'eH5jU\]7(&3h!Y++X%U+r.n..GTZ7(%Y6&Cg2n807Su1J\=W_/-5*HicWDp\`Z13TTc7c9rPFcc>&07hiO'Br1q1$E<fkqKEY8ce<+'XNVKL4/oUSN2@0L#=go$KmkoXMZ#8-M2C='!jr)"R01J]AB6Fn(@F35ZVhrC#*F=0;_Pe`,H?l\aDq!i&1JH,IgRfAH+EH=Hmc5L]Our#@HUp3c]/S[UM:oXceAlh?.j(ZqYRVs17tGVD<X?A$2]jTHq;*rR1skg,8qs!V?r/q$p`#ItrGa#?.52pN*(')gb9,*H+gSh.K6E`eh+gO`&3!*%q_R3/=**^SdK!Upu"VV`(%cMXH1_LRk;:_$98ZG)UTUPgeDp"Vk)9O,s]i/0S#ZFs@KoP@>XqA5'n;u$~>endstream
 endobj
 xref
-0 19
+0 22
 0000000000 65535 f 
 0000000061 00000 n 
 0000000102 00000 n 
 0000000209 00000 n 
 0000000321 00000 n 
 0000000516 00000 n 
-0000000731 00000 n 
-0000000943 00000 n 
-0000001154 00000 n 
-0000001370 00000 n 
-0000001587 00000 n 
-0000001805 00000 n 
-0000002026 00000 n 
-0000002244 00000 n 
-0000002503 00000 n 
-0000002573 00000 n 
-0000002874 00000 n 
-0000002941 00000 n 
-0000005353 00000 n 
+0000000732 00000 n 
+0000000953 00000 n 
+0000001173 00000 n 
+0000001360 00000 n 
+0000001643 00000 n 
+0000001927 00000 n 
+0000002136 00000 n 
+0000002358 00000 n 
+0000002580 00000 n 
+0000002806 00000 n 
+0000003028 00000 n 
+0000003311 00000 n 
+0000003381 00000 n 
+0000003657 00000 n 
+0000003724 00000 n 
+0000006226 00000 n 
 trailer
 <<
 /ID 
-[<521fcae415e36c205a3a5991a5fe3352><521fcae415e36c205a3a5991a5fe3352>]
+[<fc71727000d94b3a1cc26d3eaeca34c1><fc71727000d94b3a1cc26d3eaeca34c1>]
 % ReportLab generated PDF document -- digest (opensource)
 
-/Info 15 0 R
-/Root 14 0 R
-/Size 19
+/Info 18 0 R
+/Root 17 0 R
+/Size 22
 >>
 startxref
-6937
+7853
 %%EOF
