@@ -1,7 +1,5 @@
-EVIDENCE-INTEGRATED RELEASE CANDIDATE — NOT FILING READY
-Open Start-here.html after extracting the ZIP. All 51 jurisdiction guides, historical counts, route reference and 125-item master correction register are included.
-Educational research, not filing instructions. Historical totals are reported candidate-route requirements, not signatures actually collected. Current-law reports and 2028 projections are not interchangeable. Obtain the official form and confirm the exact route, dates, and filing procedures before collecting. Audit notes take precedence over contradictory prior research, but are not newly independently verified.
-All 125 audit records are included with disposition; inclusion is not closure. Some high-priority corrections are applied to main fields, others remain explicitly listed in audit notes. The underlying baseline still contains unverified or conflicting information. Original Muse evidence is included unchanged.
-{'Partially addressed by unified PDF/HTML/CSV generation; substantive route/status issue still needs review': 30, 'Warning added to forms field': 1, 'Applied from Muse evidence; not independently reverified': 28, 'Audit finding included; independent verification pending': 57, 'Applied; official SOS page independently corroborates 3 p.m. rule': 1, 'Removed disputed national-party route on Muse final-law finding; remaining route details require confirmation': 4, 'Already corrected in baseline; fee separate': 1, 'Applied official-manual figures as reported by Muse; not independently reverified': 1, 'Corrected link added from Muse; not live-tested': 1, 'Already corrected in baseline; retain source conflict': 1}
-PDF pages: 102
-No nationwide independent legal re-verification or complete source-link test was performed.
+2028 Presidential Ballot Access — synchronization review candidate
+Baseline: uploaded GitHub ZIP, commit 532b164.
+Open index.html. All 51 individual PDFs are byte-for-byte unchanged. Combined guide is regenerated.
+Website and new CSV schemas transcribe revised PDF wording; no independent legal re-verification or claim-by-claim closure of older corrections is asserted. Archive contains prior website, CSVs and combined guide. research-data.json is the structured extraction baseline.
+Review the candidate before committing.
