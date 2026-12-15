@@ -1,165 +1,412 @@
-%PDF-1.4
-%“Œ‹ž ReportLab Generated PDF document (opensource)
+%PDF-1.7
+%âãÏÓ
 1 0 obj
 <<
-/F1 2 0 R /F2 3 0 R
+/Producer (pypdf)
 >>
 endobj
 2 0 obj
 <<
-/BaseFont /Helvetica /Encoding /WinAnsiEncoding /Name /F1 /Subtype /Type1 /Type /Font
+/Type /Pages
+/Count 4
+/Kids [ 4 0 R 9 0 R 14 0 R 16 0 R ]
 >>
 endobj
 3 0 obj
 <<
-/BaseFont /Helvetica-Bold /Encoding /WinAnsiEncoding /Name /F2 /Subtype /Type1 /Type /Font
+/Type /Catalog
+/Pages 2 0 R
 >>
 endobj
 4 0 obj
 <<
-/Contents 18 0 R /MediaBox [ 0 0 612 792 ] /Parent 17 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 /Trans <<
-
->> 
-  /Type /Page
+/Type /Page
+/Contents 5 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/MediaBox [ 0 0 612 792 ]
+/Rotate 0
+/Parent 2 0 R
 >>
 endobj
 5 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/nomination-papers-2026/pb%20nomination%20paper%20instructions%202026%20final.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 622 561.792 633 ] /Subtype /Link /Type /Annot
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1551
 >>
+stream
+GatU29lo&I&A@sBm'4f+$jlG[3SBDPAgZPa@U2$3%kn;]E(Nk,5cO&@a7fTW/\+G7Pp=W-oMSf(h=pUfTbp"Ns'9h:=%dl<5,!YWE^`P<V6p.kf?9(#Y0(ud;8dL&$AoU%?KMXDlO/2q&W>HW2B@<*)1AiU7<(m&bA#YWGBZA&F(fc&8cCk)+)1Q9s4i]4'kJFd&q/l)Ub&9'=YM>b_I(2i<mmNS7Q*S9a]l@9D;/:+XD;5QrC*&rcK@,<=1+^uU$K3PS:QG=4W[?>Q!_C"/'<d(#BFO8e(S/MlFr.^Z=FYL$hqKpN)aTOgadSp;<2+.-<=`S"g)*:+Su%*<!3n4;<;dp;H0q*%aq8Ej0=PSe$47%P<>3os-2[Q[GL<o`[T,7Ontt'F-[T:ff_KddjcE`mceBhqU(6LB9%BQNesc`T&Qs8.4Zf:e1ON=<$Sh<3O[#OqKH@DdPXVSh`W:)d8`)_j-Yd1.rGS_J>=@#&[WQ">%omh+l7<=8RjWeEebI/3dKXQZr2_u4UdXP2:RL@lug&VR]f"HYKqt.2*,CP4q8j!Z+f)gX[Khiik@F'[>mmkBMcLo[l_u*FDn])HN8Fd7Vk(M$UP[3d'c7CfV%RS3Zh:`"bdHP_,s<AjGTlI]Q*Hd/,c6AX[DSNqC?'$n_;/+kHUPBWP@b"lj49V_qA]N%sLsdk!!.P#ErQ#=2\)PHm=Jj^K**l;$Tm"e,<[.M<MB4jhSob5+j*u9o8iHbA6JLr,);=Tfk=;f&]M]jt/GR+@G*kE9fq1`;3/Ya-b-WPm*^Q+spR?6WW?rD&4t(LK8rTCmKPQUF\7UH^#C9k`YBlGs:<:d3l1g71,%Fr&jK"kDN*5"mpWK2SQCcdEg'<eG*WMn*[B^l0`;dMnQJ:,ZQ>8pO#A#OIG/L]"lB\NQ9%Qa@A;aQABtmk[+,fp34si.:6Td/3+3aN'rRjl8=uQoPd!k32g]7CQ+DYipSpBX`-D"Zh!3?VFBhlrucGI!8\*PgZ7?(!OFbbW8;L$7_Y[e)scg-b$iBJ^=OdWeOh`I-`o%!<tnhc*i*uXk*jnkPB=BX^OX?]$d,KA66d#=F#>UNh%#EDCC2oiV?':&8=kh;no,ZU/PRI*?TN>5%$!i"\JDBX>eU2<)V!l+n9LWr6'ekB)lQFG@jUZbl-B2?gOD9RfL?C\5:u-uLQ<NpDs![p0Ala+k,]t6Sjd@9oLAe3`DFH_=\73d0ld/f3VLO.[Nb1Q78r@F=>N`6!B2MPcHg\SeEL2?UE1+Bj1MhK[mU(S?KhYMY")35dNRQb820HdNNF6aqrTCr[YtiCIh`]7>*^'"3eS;X*=^MhXG)RKilDD.S][YI_7Xd"C+ETIf*BNtTbF,tN'l6'r_t8d,2P<W;"$2bFJZNPS^9Ak5A8Q9)S-1*1ppGZ3c4=u:64=K9UbeP,sA]nkL#ip:74U(<B.2Dg1/K.'O-[^Q7NHP<KB:i+45+][EI7Fq!D8a.Dd!8L@)Elc(1X/ls$PnDF&>pEEY@kOSE>'Z'%)?KZRAP\^dl3/5UK4ATp`N?2P.pWK*k~>
+endstream
 endobj
 6 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2026/nomination-papers-2026/pb%20nomination%20paper%20instructions%202026%20final.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 611 255.432 622 ] /Subtype /Link /Type /Annot
+/F1 7 0 R
+/F2 8 0 R
 >>
 endobj
 7 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.pa.gov/agencies/dos/programs/voting-and-elections/running-for-office)
->> /Border [ 0 0 0 ] /Rect [ 50 596 339.448 607 ] /Subtype /Link /Type /Annot
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
 >>
 endobj
 8 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2024/PB%202024%20Nomination%20Paper%20Instructions%20.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 581 560.456 592 ] /Subtype /Link /Type /Annot
+/Type /Font
+/Subtype /Type1
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
 >>
 endobj
 9 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://www.pa.gov/content/dam/copapwp-pagov/en/dos/programs/voting-and-elections/running-for-office/2024/PB%202024%20Nomination%20Paper%20Instructions%20.pdf)
->> /Border [ 0 0 0 ] /Rect [ 50 570 157.608 581 ] /Subtype /Link /Type /Annot
+/Contents 10 0 R
+/MediaBox [ 0 0 612 792 ]
+/Resources <<
+/Font 11 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/Rotate 0
+/Trans <<
+>>
+/Type /Page
+/Parent 2 0 R
 >>
 endobj
 10 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2012/09/01/ballot-access-news-august-2012-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 555 340.792 566 ] /Subtype /Link /Type /Annot
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2130
 >>
+stream
+Gatm<95iQE&AI=/b[gfn@;A;7ch>jYp4XRA`n2?DHXJ8UAlb3s8oe=45CPgp&)2qX"ieQ<9oA#UnDha5))61%@J3oALu'`IQX:UbNttAt^>m]%,MatiluS4i@%YKq;o_U;QA"=DN(%/?c91_D2^H'l$Wne2$Xs>OUVJ\F2Dk4To=Wdg>FmAE1G'Y]nS6Fe.'Y7,B2C@mJ+WC-=:'mQ-OO@@k+NHA<fQ9g0pPpC.[>:]GXhEibDMau&@/>"#MhsKX!5UT/^ID=D5Si1O9]rW^Zh$Y$p#eq")%$&/rUcPi0$$C!i(&'3\GJZ`b=mUFqU77)#.QQDDp\3O'^5pYJ&Yik&jT_<j.(JRl`Vanr[!!el)Dr;rT=1nuAQS/4gP8Y";8`kd2P*Vc5468sl_&iF#^O`epl<>-'#q/rk=Y<fNE@.]SrC/9EJm*X:54ATGO1:.q!I%3^MLH6Jkq[A)W(dU38IV@)q[Cpt3S]V]*%]'c4Um.G/)0mgfV2t^JahGfYQ9J!PSWLRV7@2!=@g-Uu>XZ9UbANI5Re?)a@_:Ej+4Pcr@!<OCYQ10Z'Ah'-$mf!6!;I**G=$2sPU*uiQA2cR`CH.F"=-<^D8mZ_^e[ik8I%Il@j:8?`Z=&5"[8(8Mc*irslorjN3V5DW"p>#&=)+#<ALq6H)Z[OekuK#5"c1-:gn<FR@9>gEJuFZC`Zg1(&M7AG3!lJZ&NP\d(?.936SI`V,sE=*a-TRXgMU*c:>^geF7%8c0$<pC#*cpCejO*oq\_`?Xq%/H:s+q6(hXD+^D!"t%maZ`\mG6"4jI\_YdrHXof@!"-;'!Ypu&6FJ78`GYW<8f4e[KkeR=&X"JchAJ$oC(SVAa9_<6.!mfigo)4BtX9h4*n58Tt#c,FiXFQ!LI0,FNq3m39\m>XAUr>r]F]NVMTcg)cJh],L/9?(Uh'mBm0)]iio<<Hoa)I.mJO)U.c$+8rV5lG0NVkG.tpj1D]3U(Jl$U[a;i:hH=hK-Bpr">ZDfC?!Je/n_``PSe[oQo!4"*u,oq;u&$Oj,'H=rcQ7*+(8p$jZDRad@iie6u;>P<4#9-37k%'D%sG)Lrm&3Mf5GYFhX[APlIm*ZdJ1+&1T.q,6J%4sMS99Sm%J+Ofi08c=MGLDqTtJ&jOB0'e>ICu`]WW!i`R4NLM\IC@RI1V0oFmXDr7HKZDE*2]5<@rn&HbkCn,.)L*b%,"rO'Y8gD(p^i(aIe)lL*>=;LV+1\1(;iBB;EeQXGsZ2BHm'+HZlK-mDhD_c35@M^/W-X/7#umOhp'7OdGg1r^QGcN>"1n_Tq1"=7$("cqj9&;V&uk3p,\(ftcjreMH9s."2N5Q`*W%O'I+.C>0G#f4q9YZd=?BR3Jj$(kYc/0h4&<LO6pY:!k9Ab+fEU,9#7aF'jeE<!J*]fAE1_<?6RuiK.IQ8BtlB7Cj^jAb+@_`KTbMXEnnrZ]e.6F?hh$pj]=c4GWo$I$ZTIq`N_T?3#%NLQ7b_-gjeqS=ptL8UB+TcG0+Kal;O@>KL?NH+DeFmLI(/]^cY(4X$Q+*<-4tUUJ)CKu<`C'K*?;90:h:KS/h5B+MOPXei,REYQK'9$7<LO^,!43Tg";X%.YS'6"Xi4#:p[fBGn3(=RWj_GupH#q_-]IRK2Js-].!V][sQP4i?'5C5Ug*<1>X(!^mnRXUOr]&D9C$`>TD,',8WnR/,JQF^`I\HZC+)/p?H`PU;0RHCeI3=9r7Q>)Q)[[qs&XI?/DH;hLUl"h?Nj]*mTITl4@YeXs=a"3L+9+Fk%:ddi,G$*"/W^>]A-12ZogK!PcjDJP_g(,1^^g,WP,Fh5u3;To??&dkb\-Ia*.ub4(m&IDDE&O:j%g,>'P^rhZD1UTe1)AM9<s>noCc=5e?m1%h9B?ANS8SCAkLZHIU#i'\GOKG6dlVea?<cj&6Ht1s[i,m4BBeCf+i'3IV0o=YbEr#ujr-'jMUX)4,MBd9K)aE%biGkd0T7imYPRtt6_'#,Nj_'s?-Mh;I.u63j9:!!:-9'"`&H:fhEd/Y0/5Cs&0]s&]<8]!]#m5m&BD\h`L"9qCIL#^`Ue;0oRf>AA2&bUi9NX.EfGT5o7HE90qUX#@3"R:QoiY1KV:1\)8Mp6YbIt`rr<?^QYZ~>
+endstream
 endobj
 11 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2016/08/27/august-2016-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 540 340.792 551 ] /Subtype /Link /Type /Annot
+/F1 12 0 R
+/F2 13 0 R
 >>
 endobj
 12 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2020/09/27/september-2020-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 525 354.568 536 ] /Subtype /Link /Type /Annot
+/BaseFont /Helvetica
+/Encoding /WinAnsiEncoding
+/Name /F1
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 13 0 obj
 <<
-/A <<
-/S /URI /Type /Action /URI (https://ballot-access.org/2024/08/28/august-2024-ballot-access-news-print-edition/)
->> /Border [ 0 0 0 ] /Rect [ 50 510 340.792 521 ] /Subtype /Link /Type /Annot
+/BaseFont /Helvetica-Bold
+/Encoding /WinAnsiEncoding
+/Name /F2
+/Subtype /Type1
+/Type /Font
 >>
 endobj
 14 0 obj
 <<
-/Annots [ 5 0 R 6 0 R 7 0 R 8 0 R 9 0 R 10 0 R 11 0 R 12 0 R 13 0 R ] /Contents 19 0 R /MediaBox [ 0 0 612 792 ] /Parent 17 0 R /Resources <<
-/Font 1 0 R /ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
->> /Rotate 0 
-  /Trans <<
-
->> /Type /Page
+/Type /Page
+/Contents 15 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/MediaBox [ 0 0 612 792 ]
+/Rotate 0
+/Parent 2 0 R
 >>
 endobj
 15 0 obj
 <<
-/PageMode /UseNone /Pages 17 0 R /Type /Catalog
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 2350
 >>
+stream
+Gatm<9lo(1&\[L3oH=HcMhD-#6UZ<bASF)-a[WO8\ZGKY"GZ!Y^^N=]+O*l7HsR<h&<mlG\Or$CUd7\(^A#44KOXj+iAIfp52OccgOt`Smam]IU)DeeSSmjKU+D^=VK7X#.KA=SQGk;$rqSlZ18XW+.[jufIjjR)`R.?pXMiMlZSJ)rj(q<7/4hH1YVo_DkE>1d:F*t_@#t7f1qJlS]0j+B=pb$Yh-!m\8nh]E,`<uc?5Y=eZI2<Qo.=iOB(S[WZ<BgmBq-g4dJY<Gs2<1f*p2-4b-FJ!-6:n7m@q3A?-q\\JZ@X3'JIr"*,2<B[YU&2RN[CHPJC[sZG$"A.4+SIH:WE?NTb;lOL<#bp7r/\^p-fiC2"[p?-lc?8oForr!U8Pd4DS+)pOeofpmI;Ti&XI_OdMJoI!8kBpS>eCl/E@?5hW<>Q$GS$(VR8O6G&ZO#M1TOWHtmmNP9\VmD/&@p0bb-)V+7BW#)[b47ei]3=?'((jiAW\1-7jDY,+3P(Yadn6d&Q'@cDCbJ;#^QjJ1'lAZjEZ@g:ZniboZ=`R`GtDdeZl_)]&-XO.3JJe(abJ%07]t<aK!QX;3^:DU<@RC5,ZNAFkp#su<0B@ketuDQjT*EF'SkQ:_l+4*<Rk'Yal;78fYWWq)(L0.g8c5l!n9hNPs94!\S8E8N![M<8q[K%Kdm4'#Pq7=S]`oHPNPX\\dO.<i>?q1>9c%Rp&C(Ao_WI;r8Ud*9]NU4_R6[p;[Pqe*"^o11e-jEXtD1.Y*G:*aW_F"l&##LoFE)SLIu:olSWF`;gdY1UMp^`Ok5Qm8_mE>hcJi_",_V\D`"O#Zb`891H8,`)T->s2?e=lGoo(e5uHpAJ/K&eS'ps[`0@$oCsJO,l^=t>2HI@T"W)iASDI:,Qk$o?fLGL%f"uIAi,/OTfYC-3<&*W(iT'9c.33MEYIm=q"'Ub%;^,:[4A"VE.M\ra*rS8E0?;bH/YBf!roEVT>CPZRe?M+uDtol'-rOKB<@K<Ndpc!T.>is@'7T,m/>G4RB6S%-[T+tqTPE[g@r:G_-=C92!!!!XW7\<kpB:iYGAU.HL5Ar_<=K`n'](QcCKM`#%^O]M#doUp$g/i4A2Y&jCuEKaSA_V_mqjIoeNqqQYMaQ,#sA<>lQ#b#$[l^]-jY8i=1RMi'MgD2E2DPU_tUrcDUf(VBQQnESe#+MP;l0t7=o6$^Saq1"\.6)fJp,H9'o"/edOQPfmgq3Nj$VnKk%3FRhiYjad^(Fd.X`@*::45&(:Ou#ZC_tgk?Ds0TIXGBJ1s$,f'B]9Eq^/k?o/I0=a-Z$@m,?<"?)s'lN?PmnTm?]"s@'0!!^t<2eM+oIsHYK'F='-NG_\3e+/n4$rKD74s1/ntWSKZuJicKW2B%$,oiR3tj(Z3h`2MR+NFhP#oIW>J:6CC%?o7qP5*t\l>@FcN/4^4JONJPZ^eX[LgWTSY9YGHm'!&)osVH<5n_Jk+69F/RVsd>#G"4Pt/O,8H)-3X4"tSdCR81o,'ss_n5LEo'Fl^s+b+Q<+o.\,m8@EoEN2!Q#GA6Y'82RSepSCiRYEBeIfNh-&^A:nfln>\0JI\5&\=lVr:G_6+k2anWu(mGqL'ZmZLW':8IR(+,%qK1B0u):M$mqhueV]S'V3f;Rj<)U'-=tqSbbNde8K33%nJo\o':>I=#P@,+ae5#A.u&#Z*)EL?ENb;aJPFOG/`+VD8g8M1ke#\`4S#Rt5"WjTPDd(K,9L7_hUmdAK3+jltM2k;Fm;cTCe38g>8*^RHIF0g\&C:]mcC(b&UPqk'Nd/oe'EH*nL<0>_0C=>^kdn#e?SP;Ec4h1UQC>UkOB\$kg=]k6K#p)-CN-5rS**"hWK/X<Wb"`:J,=]BMq=Li[q<H90"E]!&FF?i>t]_Er]>7DX%E#Ps[>@rOPIM_g!Q"hNoUka.1[Yi[.17cbJiq[1%dH=F\4W^lRDYK6bf-3bloM$+S/a+>M7_URA:E?rUrRus\)2H6?h25^SAMOSH7kiFg'_ieT/t'_*198I`!U!m5eSH/JRq8XWIJM3rnVkfG_$5'2N5mWKp5!-bo)nMnI7bS"Y/\g+;2!b^U[!7W&02'3/pVdZ^1"/1M\4@?fTlWlTYBtVB*SfmfLC4I'i(@]\j^8)rR:R=)s8SsPm39Eja=7;N0Em6#c=qp!:[l-E$m2k$5^0cWNjKrS&B@:![-3D_%sB)WdV%c;NF[TLG&jmkA4g.ir3A,_@MiC2qjI=(75TY<$+`1jo/re)_>r:gB7B+l*dH?Jt*=+8/F6q24"K5F>"VhdJX(HnhMUK^?Jp5Q#WIfF8b*poGZYR.]@jL#oMmtE?*#Lqh>ol-f(JSrrIMFMr+~>
+endstream
 endobj
 16 0 obj
 <<
-/Author (\(anonymous\)) /CreationDate (D:20261213050228+00'00') /Creator (\(unspecified\)) /Keywords () /ModDate (D:20261213050228+00'00') /Producer (ReportLab PDF Library - \(opensource\)) 
-  /Subject (\(unspecified\)) /Title (Pennsylvania | Ballot access research) /Trapped /False
+/Type /Page
+/Contents 17 0 R
+/Resources <<
+/Font 6 0 R
+/ProcSet [ /PDF /Text /ImageB /ImageC /ImageI ]
+>>
+/MediaBox [ 0 0 612 792 ]
+/Rotate 0
+/Annots [ 18 0 R 19 0 R 20 0 R 21 0 R 22 0 R 23 0 R 24 0 R 25 0 R 26 0 R 27 0 R 28 0 R 29 0 R 30 0 R 31 0 R 32 0 R 33 0 R ]
+/Parent 2 0 R
 >>
 endobj
 17 0 obj
 <<
-/Count 2 /Kids [ 4 0 R 14 0 R ] /Type /Pages
+/Filter [ /ASCII85Decode /FlateDecode ]
+/Length 1972
 >>
+stream
+Gb!#[gMYb*&:Ml+bY%t\&R@r`XQF*KUtmVa[b8U`4u>Pk9=2rE&ljg0&n!qQBBWRf`b&/BFqDfl3-46Ob\4p;`%Q33M]1Nu#_I7/(l-KA=R='^3eXu;*C"16`Y7k5Ld!f<H-"t>O.?JW"?_;TP!#Y#$;Pc1Ao_N1oS4qI;4N=8&H%p#/4F>oMOt=$P]j8W(:6U2CD\&5VWk7`\S.4XJ)JDh9%BpRjpGYP(W%ZXL^K+-UbKarDdb@?a?nHfBn1t$I0lZe0`$d!?h9B?Oe:h$b"[!FXrfa+Rs59COs2D9kD)DG,oAOQGoC,l4NA"f[t'5FOhKZn#F;mH?/U@RLUWO"#VCkhcEpIB$:If:nlht]2,fl8UF'^fdPX"6iV+ZEc52R[pgk='B(!$rHUdFOjpoMr@?bgOis8Em6,VV5Sla4<4++M_!&rOpOKC4FQAl&2JJ0Q8gk@]#OeSb1Q+_&O17!4=0_5o@%/8]T[C9K>]bUNGcWB'7c3@`-S)OcKh[g+N6lSotO9Q"C/ieegdok-Q%%P$'@:(r,ASNW>@gJ'/XS=EAdL5Jjplb!LE0j#VO3s?7nNA]Uq1#41;f=aU-kZA_r]V2W<MWD3Z4sYp;3M\+rZ"7UiA`T,H>afuh^DGjLRU]d<_GRe_1i(G9Bam4&JfX>;em`G^9Xc@Ut:J>]pQNsh&aX1;-6GC+WsD3>E+Iq&QL\(`HSOBbaY$'b!#<,oGjtLU685"(-#N'=!aS=#R?Ef-BiP;g8l;&4KVN*PpIBTW_aI-WijmC>0%*=@+%g#=B-cT4^+XEQ!-SaN,l?&q']?kJ;L'5$>#)9Xl@8k&?Sdj1;Yo-&q(m@X/%5@C+[r@R%\[21p^Vmcq*dq:$uVF/LnDejF'IDosEC[^VJ?\*bs&WNuGj`hR-Fq'_Y/*`Bp"d*M0XJCARe57S`#U;>$b:rC9:J](l<e-M=WAWg]q5At(W:bM#_c"u.#V<LoE;0cWd1m]/(t:L&4!1`e]W%t3X9@D";h_TkaC&KW>M*L3F)XE_>0L";"^c3Cf"2e"mrl&[oSB@aNIX!"p^\=gF,RYdmr5b9Q^'XZbq_<K)@Vpj\R#qB;J?LjA$YF'Y[cZgA8jlE[h0D+dp7u9cG%.Gka4F.>HS;?)H342RXD,b5g\<=peC.`c.H"c<9I>E_K&RCSsMAiZQmk7k'O]H!+Pe%5VV5Hf4>qjlrMCZj&>:HugmZuXY^]fiL?guDg"-./MG\uN&?C;6L8[@Vfcn<&'8NseRaet"G>&mc=Wi_'L7(U%OC?fo[_M>XB)`kb&JeK[b=AsfTQ:d6>3b!Vn#n$j\':pmjf4/6VUtameoD9TP:X_o%@Z-r1=;8#"<o-rF=#V1R.$YRcjB_t1eb*%mh)\OUq-XR.9]<q+d@5h(@N7RHlI+mFr,F"9CSEOCoDVo=0=GXD:6K86_Si^KDI_:R?\R2jB\%8XT'r65VV<hg7r'&;CXV$e33&HIdln`ue<XpIS`e=fZK_20NcNs-mctL4a_pcNc8"k[/A%P<MB6+gFYf1Oa#*em1h=G]Hhofe$2tom#Zr-Z5o>7e9$>837tV5FB+6UXLI6ZL/IOH^fQQqd/Ss=1m@ID%_FP!_!+F>`@MmqW5ehHjHNM.kUjIc=W2-/3`Aa1:2JE!XW_oQ!(5?.aX@9PaOJ=@Rf(b$Dg9m%o/6^K._-#G0:d`q7,)I$>&!SSY[aLJGB;I1ELY(1YB,PCe)l!8plDNI6rX_kKS,+@YIq=%KWu%AFBVnJf/\:3$._*jfqkN?@h?T=0p_1s&DHqOtCZa@D"'"dfH)ht'[WfKtW_rV6Hl"2C[4:Prk$&07%U>$1mncF(8PJ\d_qYFm\up0sJaY+4(?jTZB^N\<O2'fub<6nb;_?=e\(EG%BWkp_*s`nZptN*[:O@ILC^R^9eAW.4)f)%7$Q]a*IbsA/YcU#ok_`\k@JO5"07m/S`:DaQVl9>jS?VT<pV3DS~>
+endstream
 endobj
 18 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 2691
+/A <<
+/S /URI
+/URI (https\072\057\057www\056govinfo\056gov\057content\057pkg\057USCOURTS\055paed\0555\13712\055cv\05502726\057pdf\057USCOURTS\055paed\0555\13712\055cv\05502726\0550\056pdf)
 >>
-stream
-Gatm<9lo(1&\\'CoHC3\#mg[kp[Sr"X5-L8'5JoFq@MaB"GZ!=!=TAFa=t@mY@dis>To'6;Q7g%J\cG(pZpG7-QjKqJc.N"M*A"Spd7;48?31'@rG&AO*%jWp[qfgYFPAE$UZJb1Z(AH[dW]gd-cR*;X>#o0]u`G(jcCD\Mp+6GeK!6G;$;(4=5E;.Ij!1^XDDn1q6WhRm5rr_X;M0Ed#.C+"a_#(XC$aJ@s8T>`=;JNeA)/8O1jh+CI]cGB"?(UN@gq.V'ts&afFZBgWi)W,,*V.nrl0]VP2`-WM'jW!KG`2BjSA'G;MM\hGn:87\u_Koq!S=,((0X]-HBR@2Lj>,lEd9Ee??,#a=D3DuZ:6q6t.CJNd!Xbm0%%2*ZZGK9P2VU,k:PSa0tkrc96H!cgS$.hVSQ"$:TO$9\*:`5[l,e_m08AXDI/lK;UUpH&thu$OS)ig$Q[nl?P4QSHgr2iIC)TgVm^6[DB2K!#e7lOGL$p0'm7XU?f;.@)[,+.92Jh<EX`%"+KNd.UHE>J"cA_N>Ynpm++/=*ib5FK@fY_1Z.ZN,+L@PY+fi@k+:0a/[HraH@&9`<Xlr!X.3(7?BTLoCPGi6_m/af9Fl\"CNV7_;UIg[sGi'p<mnT<[k_\[:X)*4!hMf(st?Crd"(5qlfH)9DF>L_3=ock""^X;+3B]s\.coV[.WeTt/[YI$L\YWh=K^44\C5CO"#U&TIu:Zg+b0g>SB`b5:/=D?8R9"-2aRA/sMC?7IR0HHhOQBV_/PUNM?'V$Sq&U^jLM(@^)&PhLd`fi?[Vq]4>3[h=UD@Y8Z5#N_*H.>)Nn'u\O3Bo@eI)a2+/%&?-EgWu/!h:YP,r`1aWAFmSAZkN`9.D0W9<:NTFg@A(eO0+i2ZTUC5>&U@7(ta+GlA4J?Rp5n-0_KX-;Z7R;=:5:f=W%UK%G?.o&r!Zd?b?hIZS?b!I(XlHGl,O;P(al[V%5IAlM5]1mm>R-H<C>lQ%$noQd@FY\\H(q#*#6`&8UF\HVlR!e9Xch22gKf7]Ll%0+d+0e,u[+;Z$i!_8oh>'#UV88qZLe6%UH?Ae%tR7pq:_Tt;PBWG#%g.;:&KT:[K2XJf"Vs/7u<jll>ENT_U+\*g%d4'^KIZN?Y>&PE95oU6#/i$Rq*DV*abWp(N>a0cN.\\C)pnhTGVoitX>P'00O^-T[j,mWm[Ju5_iHKF,@/@/2h*?;*@Lm<4A2XXaGF[j)4i3VN<XS@5l9D^J)B'X=3^TRo\id*iH4.bn<E:/_OgPfs,QKOHXnGgP3Ej']$[[sZ[`B+_)+GNj[[+#Y;#8Op8CYV@A[]Kj.3Uca&slZ=dqJRnNG66\JAUFeh+H]=iDfL\ro#:?nF]&+jt@'@0^af4X3D)mY7DTX#\"?65uqliAZLr1YE,cL:-!1r;W#p9mIalFRR@ZJKuL<MpugT]cdD0#PTsqZ/R=rZ`T_N3&$C5R2THRb?S[&Nc4bCZ-fLeX[_g#,b2l.S_:WuHBijDkO\@DT14$5uNQ7%,SH'l4@R6tkQ&+GarR)-NG&*=3?EFlpS>3O,J,F7UpE's,<+U4i4A@t4kp?:^EX`rJ&R]"SbIIqkn^n:PHR7mLatc^<*mc8U]i^eA&bq8>]g6jMKf]Pe9qe/YIsDq8S%?()H@KtM8idR-;igaUjbJ;e#hai;mOas*!$l=5G^=isMd][&-PMicJWGDP"q/6AnBEDq8#$k9Y]UcIb3SFiCXde`$ZW*pBAALQJVe.k)e5\fRD".82Q_BG@7UJFE2(,lH\#!]>Uuf@"d5iRU2F.Fqs6Ml&qp7+'_6a"S=`!^jX/kmd7!:WldcbeLY\/irG?Z(1J:6oCCJcs_<idsR[6po'4jb)6Djr's'6<T*q_'Hbmmabh:ZaaAL7fCfkq:qH1Zk''",H@fLT3oFPf?Uei:(UBOHN%`)QA?R"?NBJ/^m.E6ak*[_&'i\&DOQO%E0i/,=^T&UVS7@nuhrID'SL)m\SR8*=_Xh-h\9VQ^Fii-<hBn584r4_>`1FVTP"q7pqW^QSG9/rk=BX/$G'k8eL_LG'mKa(c&/>mKkoN!d\oSb0q)]ES4TG*(pu]0:Xn_@dTu];ouZ83^blJfjWY2$/U/!oq\'.:AiF5Dc+2jglqMICd1-UD1oP>*&(l.p9*Y\VEWe<=q"e-JrfZ][T;6qD^*cDC<1NY<(l\a%H&P<L+Atghr8o2l0ZN@2&iQC\fg^Y#*n;*h]Tt+mWBTXs*)$RoX.&cktoV1oVn;=C$<'?Y(7hjDqtNM7%abi"gQ&S=$h>a'H>s&@U50,G<=bhQ]<5dRMsfX\qWRj,3.6RCp?^9p='f+<C5:.m8F@d9*.25_Y-4;f<GqT&.q44r[24\\FqqRmF[KYIX/2H@PlqiEJjKRqLI"Aj)Iu##8<-YXb#ro6S"7$sU2=3/a5`IdaU-T-Go9=ae7tqni`"3QT%VhC^gNi>G9L3k7kCghWLHD2UP]'BcHAahV3C\87T%Qi#`e6a;Pj^:6Hce$[n1\iN^X5ArbL4P\bqm_0duh`S">G4T]VhlUcq(;'HWHf"o-B31o%"_grBYd@('Fo>Y+)lB+_s,EHGI.?U'\PuCK/Z.#3FksEM=2`pcIbAi:'-j&/r.[[nM/Dl;\u`?cJmN4?CU5"h,AoNk;,lYO<cKM-@o`)APpdHpOUjc@[TWZ6rCpheh1#IuEA8:~>endstream
+/Rect [ 26 591.3 460.6135 601.5 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
 endobj
 19 0 obj
 <<
-/Filter [ /ASCII85Decode /FlateDecode ] /Length 1009
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057content\057dam\057copapwp\055pagov\057en\057dos\057programs\057voting\055and\055elections\057running\055for\055office\0572020\0573rd\04520party\04520signature\04520requirements\045202020\056pdf)
 >>
-stream
-Gb!<K?Z2Dr'ZTV=.F-26FqPW*6BX9/?.WhRg9b)242"g@iP:"h"2er=.,TKoOJ])8.9#s'@Np]G5578'q&R?rTSn$oBa*uU!HuA3LQLT4,<pe@(9Wk-05#YS3=K<6`tV3g'[7.-nCSgL;?7lLGMFea2j&a=,L/e6p`]T*j(Q4o(NA5E=UDcoj`q]\S^7oPiHTVKG-1)==OW(&TL(5&^_0QrCBYgJmq.Ksm!eA.h9U"On*[>c:Z8V(UkN'R9WA/i9$9-1CeAmh2Fr>??9n&fP*^.%5qR/GMJbA^8?[Dg>bsdEde0]o39GXoh_!m!"]<oVn4iGd)s?[B8H?pf*^M$Xh0DUl#cXKhRBT4KXR$XD+]hR>D:qR`8Y^k2R$#.&K<*9Dnr*fsmA:Ve9^H/@H*%[A(*O[7A^e8:W-[q*nmVs+Y,'d<0,i=E1o;Z[P[UtP@8i9rh*.?V/KWAPAD>+Lg-)@.,j,G9X3t25;HK5;0+QZ!bi[%?]D:Qj2k(JX`GCZAc`d>;_?8=@79T%DA=5nsqP:5;,]rqQqM)[TmV^_.inlnFVfN3B>o>/W,mci]@?Js4D%0$G>!1k'<gG$[`68t(OgmPLFqF,a&fa)TA;A!3%/q@ZM!tB-%XPKja#&!&*8*d:l4a[=9?:=3?)o,SA,;T3lY-!"E`.'%4a,DdbKd`dCMOm\%qFA]eo-4Ke/LkF/9O(u6q-jgGh[J&E%@kh<ZBWR]$R0,Cf=ONl&g#TnUMLS>G^++ooiJ?FB">6o9_]6NS!oaf1e3)(L`sH#S'-WgP+$'Q*Ipf\#2aj)@^dn7Hla6Ia"VH,l/BH5P.KCGGPqs:\f!0E'4,XW(-.4<DOm7@K%jk"4;le`S#<i59r0-r'#-OqI\7.'.FqYj4CjbnN:?uKE_;LU8MsG4OFqHZ(;?okgQH2LKXA"AOe$W:1JLZjHp*\(67%2^=`=Cr"C?2J(Wj:E%[>bK8mibL"[REi"oAuJ(SFLChND8alkE>=YcLq"lROc:&~>endstream
+/Rect [ 26 565.3 582.9965 575.5 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+20 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057content\057dam\057copapwp\055pagov\057en\057dos\057programs\057voting\055and\055elections\057running\055for\055office\0572020\0573rd\04520party\04520signature\04520requirements\045202020\056pdf)
+>>
+/Rect [ 26 554.8 103.962 565 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+21 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pacourts\056us\057Storage\057media\057pdfs\05720210510\057225251\055file\05510056\056pdf)
+>>
+/Rect [ 26 528.8 317.516 539 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+22 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057content\057dam\057copapwp\055pagov\057en\057dos\057programs\057voting\055and\055elections\057running\055for\055office\0572024\057PB\045202024\04520Nomination\04520Paper\04520Instructions\04520\056pdf)
+>>
+/Rect [ 26 502.8 583.481 513 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+23 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057content\057dam\057copapwp\055pagov\057en\057dos\057programs\057voting\055and\055elections\057running\055for\055office\0572024\057PB\045202024\04520Nomination\04520Paper\04520Instructions\04520\056pdf)
+>>
+/Rect [ 26 492.3 125.212 502.5 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+24 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057content\057dam\057copapwp\055pagov\057en\057dos\057programs\057voting\055and\055elections\057running\055for\055office\0572026\057nomination\055papers\0552026\057pb\04520nomination\04520paper\04520instructions\045202026\04520final\056pdf)
+>>
+/Rect [ 26 466.3 583.4725 476.5 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+25 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057content\057dam\057copapwp\055pagov\057en\057dos\057programs\057voting\055and\055elections\057running\055for\055office\0572026\057nomination\055papers\0552026\057pb\04520nomination\04520paper\04520instructions\045202026\04520final\056pdf)
+>>
+/Rect [ 26 455.8 230.578 466 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+26 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056legis\056state\056pa\056us\057WU01\057LI\057LI\057US\057HTM\0571937\0570\0570320\056\056HTM)
+>>
+/Rect [ 26 429.8 286.2955 440 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+27 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057jsg\056legis\056state\056pa\056us\057resources\057documents\057ftp\057publications\0572000\05565\055election\056pdf)
+>>
+/Rect [ 26 403.8 348.6855 414 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+28 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057content\057dam\057copapwp\055pagov\057en\057dos\057programs\057voting\055and\055elections\057running\055for\055office\0572024\0572024\04520Nomination\04520Paper\056pdf)
+>>
+/Rect [ 26 377.8 576.868 388 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+29 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056legis\056state\056pa\056us\057WU01\057LI\057LI\057US\057HTM\0572019\0570\0570077\056\056HTM)
+>>
+/Rect [ 26 351.8 286.2955 362 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+30 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057agencies\057dos\057programs\057voting\055and\055elections\057running\055for\055office\057third\055party\055nomination\055paperwork)
+>>
+/Rect [ 26 325.8 461.0725 336 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+31 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pacourts\056us\057assets\057opinions\057Commonwealth\057out\057376MD24\1379\05519\05524\056pdf)
+>>
+/Rect [ 26 299.8 340.16 310 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+32 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pacourts\056us\057courts\057commonwealth\055court\057)
+>>
+/Rect [ 26 273.8 225.342 284 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
+endobj
+33 0 obj
+<<
+/A <<
+/S /URI
+/URI (https\072\057\057www\056pa\056gov\057agencies\057dos\057programs\057voting\055and\055elections\057running\055for\055office)
+>>
+/Rect [ 26 247.79999 333.5385 258 ]
+/BS <<
+/W 0
+>>
+/Subtype /Link
+>>
 endobj
 xref
-0 20
+0 34
 0000000000 65535 f 
-0000000061 00000 n 
-0000000102 00000 n 
-0000000209 00000 n 
-0000000321 00000 n 
-0000000516 00000 n 
-0000000837 00000 n 
-0000001158 00000 n 
-0000001373 00000 n 
-0000001666 00000 n 
-0000001959 00000 n 
-0000002177 00000 n 
-0000002395 00000 n 
-0000002616 00000 n 
-0000002834 00000 n 
-0000003100 00000 n 
-0000003170 00000 n 
-0000003475 00000 n 
-0000003542 00000 n 
-0000006325 00000 n 
+0000000015 00000 n 
+0000000054 00000 n 
+0000000133 00000 n 
+0000000182 00000 n 
+0000000358 00000 n 
+0000002001 00000 n 
+0000002042 00000 n 
+0000002149 00000 n 
+0000002261 00000 n 
+0000002452 00000 n 
+0000004675 00000 n 
+0000004719 00000 n 
+0000004827 00000 n 
+0000004940 00000 n 
+0000005118 00000 n 
+0000007561 00000 n 
+0000007863 00000 n 
+0000009928 00000 n 
+0000010206 00000 n 
+0000010547 00000 n 
+0000010885 00000 n 
+0000011105 00000 n 
+0000011449 00000 n 
+0000011795 00000 n 
+0000012179 00000 n 
+0000012560 00000 n 
+0000012784 00000 n 
+0000013025 00000 n 
+0000013337 00000 n 
+0000013561 00000 n 
+0000013837 00000 n 
+0000014062 00000 n 
+0000014247 00000 n 
 trailer
 <<
-/ID 
-[<23f9b946ec7400d076d5792a85b719db><23f9b946ec7400d076d5792a85b719db>]
-% ReportLab generated PDF document -- digest (opensource)
-
-/Info 16 0 R
-/Root 15 0 R
-/Size 20
+/Size 34
+/Root 3 0 R
+/Info 1 0 R
 >>
 startxref
-7426
+14482
 %%EOF
